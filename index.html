@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="img/mercadodevlivre.png">
+    <title>Mercado DevLivre</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+
+            <div class="search-container">
+
+                <img alt="logo-mercado-livre" class="logo"
+                    src="img/mercadodevlivre.png">
+
+                <input type="text" id="searchInput" placeholder="Buscar produtos... " class="search-input">
+
+                <button id="searchBtn" class="search-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="hero">
+        <h1>Ofertas Imperdíveis para Devs</h1>
+        <p>Black Friday DevLivre</p>
+    </section>
+
+    <main class="main">
+        <div class="container">
+            <h2 class="section-title">As melhores Ofertas do Dia</h2>
+            <div class="products-grid" id="productsGrid">
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>Mercado DevLivre - Oficial by Joao Almeida   </p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
